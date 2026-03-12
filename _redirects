@@ -1,0 +1,6 @@
+# Netlify Redirects for SPA
+/*    /index.html   200
+
+# Redirect old URLs (if any)
+/home    /    301
+/videos  /feed 301

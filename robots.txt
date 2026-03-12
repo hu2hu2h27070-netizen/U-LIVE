@@ -1,0 +1,7 @@
+# robots.txt for ULIVE
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://ulive-app.netlify.app/sitemap.xml
